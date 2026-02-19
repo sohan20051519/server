@@ -1,0 +1,1 @@
+curl -fsSL https://devyntra-backend-api-production.up.railway.app/agent/install.sh | sudo bash -s -- --token "eyJ1c2VySWQiOiIwZTZmY2U0Yi1hMmJkLTRhMDYtODM1ZC0yYmI1Y2M5NTk5MjQiLCJhZ2VudElkIjoiNmZkZGEyZjBkMGQ3MDMwYmUxMzVjYWY1MGE1OTM2OTUiLCJleHAiOjE4MDMwNTMxMjc5NDF9.Je89-JgPUQGAs_Emh3GkGVEXzn6qbZ8_skLGglvbG6k"
